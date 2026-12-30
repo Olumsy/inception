@@ -30,6 +30,8 @@ if [ ! -f wp-config.php ]; then
 		--role=author \
 		--user_pass="${WP_USER_PASSWORD}"
 
+	wp option update comment_previously_approved 0 --allow-root
+
 	chown -R www-data:www-data /var/www/html
 fi
 
